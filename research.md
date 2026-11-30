@@ -7,7 +7,8 @@ For the most updated overview of my papers, please visit my [scholar page](https
 
 ## Paper pre-prints
 
-_More coming out soon._
+<!-- _More coming out soon._ -->
+* T. Li, A. A. Ramesh, N. Bouziani, J. Lehmann, **S. Laskaridis**, "REE-BoN: Efficient Best-of-N Scoring via Depth-wise Retrieve-Rerank", _Findings of EACL'27_, 2027 \[[preprint](https://arxiv.org/abs/2611.37705)\]
 
 ## Peer-reviewed papers
 
