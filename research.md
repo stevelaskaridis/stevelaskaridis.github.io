@@ -8,6 +8,7 @@ For the most updated overview of my papers, please visit my [scholar page](https
 ## Paper pre-prints
 
 <!-- _More coming out soon._ -->
+* R. Zaccone, A. Trost, M. Bravo, X. Xu, A. Yun, F. Sala, C. Masone, **S. Laskaridis**, S. Horváth, "Prefix-LM: Prefix-Invariant Transformers for Width-Adaptive Progressive Inference", _Preprint_, 2026 \[[preprint](https://arxiv.org/abs/2611.41819)\]
 * T. Li, A. A. Ramesh, N. Bouziani, J. Lehmann, **S. Laskaridis**, "REE-BoN: Efficient Best-of-N Scoring via Depth-wise Retrieve-Rerank", _Findings of EACL'27_, 2027 \[[preprint](https://arxiv.org/abs/2611.37705)\]
 
 ## Peer-reviewed papers
