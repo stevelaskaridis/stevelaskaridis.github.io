@@ -30,7 +30,7 @@ Always looking into contributing back to the scientific community. For invitatio
 | ICLR | 2027, 2026, 2025 |
 | NeurIPS | 2026, 2025, 2024, 2023, 2022 |
 | MobiCom | 2027, 2026 |
-| ICML | 2026, 2025 |
+| ICML | 2027, 2026, 2025 |
 | AAAI | 2026 |
 | IEEE/ACM DATE | 2025 |
 | ACM MobiCom | 2024 |
@@ -51,7 +51,7 @@ Always looking into contributing back to the scientific community. For invitatio
 | IEEE Transactions on Mobile Computing (TMC) | 2024, 2023, 2021 |
 | Transactions on Parallel and Distributed Systems | 2023 |
 | ACM Computing Surveys | 2022 |
-| IEEE Pervasive Computing | 2021, 2020 |
+| IEEE Pervasive Computing | 2026, 2021, 2020 |
 | ACM Transactions on Internet Technology (TOIT) | 2021 |
 | ACM Transactions on Computer Systems (TOCS) | 2021 |
 | Transactions on Internet of Things (TIOT) | 2020 |
